@@ -547,7 +547,7 @@ index 338fd6e..861b010 100644
  extern PrefPtr PREF_ASYNC_DNS_SERVER;
  // value: true | false
 diff --git a/src/usage_text.h b/src/usage_text.h
-index 4868456..e032f99 100644
+index 4868456..47b4fce 100644
 --- a/src/usage_text.h
 +++ b/src/usage_text.h
 @@ -64,6 +64,32 @@
@@ -588,7 +588,7 @@ index 4868456..e032f99 100644
  #define TEXT_LOWEST_SPEED_LIMIT                                         \
    _(" --lowest-speed-limit=SPEED   Close connection if download speed is lower than\n" \
 -    "                              or equal to this value(bytes per sec).\n" \
-+    "                              or equal to this value(bytes per sec), except that.\n" \
++    "                              or equal to this value(bytes per sec), except that\n" \
 +    "                              --retry-on-lowest-speed is set to true.\n" \
      "                              0 means aria2 does not have a lowest speed limit.\n" \
      "                              You can append K or M(1K = 1024, 1M = 1024K).\n" \
