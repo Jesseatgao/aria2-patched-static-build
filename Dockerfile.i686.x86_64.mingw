@@ -27,7 +27,7 @@ ENV SRC=/opt/_src/
 ENV ZLIB_VER=1.2.11
 ENV EXPAT_VER=2.2.6
 ENV C_ARES_VER=1.15.0
-ENV OPENSSL_VER=1.1.1b
+ENV OPENSSL_VER=1.1.1w
 ENV SQLITE_VER=3310100
 ENV LIBSSH2_VER=1.10.0
 ENV ARIA2_VER=1.37.0
@@ -36,7 +36,7 @@ ENV ARIA2_VER=1.37.0
 # implicitly created $SRC
 ADD aria2-$ARIA2_VER.conf.patch $SRC
 
-RUN cd $SRC \
+RUN yum -y install perl && cd $SRC \
     && curl -L -O https://mirrors.aliyun.com/macports/distfiles/zlib/zlib-$ZLIB_VER.tar.xz \
     && curl -L -O https://mirrors.aliyun.com/macports/distfiles/expat/expat-$EXPAT_VER.tar.bz2 \
     && curl -L -O https://mirrors.aliyun.com/macports/distfiles/c-ares/c-ares-${C_ARES_VER}.tar.gz \
