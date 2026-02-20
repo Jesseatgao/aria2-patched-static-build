@@ -101,7 +101,7 @@ ARG HOST=i686-unknown-linux-gnu
 #ARG HOST=i686-w64-mingw32
 #ARG HOST=x86_64-w64-mingw32
 
-ARG CFLAGS="-m32 -O2"
+ARG CFLAGS="-m32 -O2  -std=gnu17 -fpermissive"
 ARG CXXFLAGS="-m32 -O2"
 ARG LDFLAGS="-m32"
 
@@ -188,7 +188,7 @@ ARG HOST=x86_64-unknown-linux-gnu
 #ARG HOST=i686-w64-mingw32
 #ARG HOST=x86_64-w64-mingw32
 
-ARG CFLAGS="-m64 -O2"
+ARG CFLAGS="-m64 -O2  -std=gnu17 -fpermissive"
 ARG CXXFLAGS="-m64 -O2"
 ARG LDFLAGS="-m64"
 
