@@ -1,7 +1,7 @@
 # `aria2c`, `aria2c.exe` for Linux and Windows respectively
 ARG ARIA2_BIN=aria2c
 
-ARG MINGW_W64_IMG=cgdoc/mingw-w64-multilib:win32-v1.8-el9
+ARG MINGW_W64_IMG=cgdoc/mingw-w64-multilib:posix-v1.8-el9
 
 ###################Stage 0: ######################
 FROM $MINGW_W64_IMG AS builder
